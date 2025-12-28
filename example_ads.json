@@ -1,0 +1,34 @@
+{
+  "ads": [
+    {
+      "headline": "Nejlepší Web Hosting | Od 99 Kč",
+      "description": "Rychlý a spolehlivý hosting s 99.9% uptime. Objednejte dnes a získejte první měsíc zdarma!",
+      "ctr": 4.2,
+      "conversions": 45
+    },
+    {
+      "headline": "SEO Optimalizace Webu",
+      "description": "Profesionální SEO služby pro vaši firmu. Zvýšíme návštěvnost vašeho webu.",
+      "ctr": 2.1,
+      "conversions": 12
+    },
+    {
+      "headline": "Chytré hodinky se slevou 30%",
+      "description": "Limitovaná nabídka! Prémiové chytré hodinky nyní za akční cenu. Doprava zdarma. Objednejte ještě dnes!",
+      "ctr": 5.8,
+      "conversions": 78
+    },
+    {
+      "headline": "Online kurzy programování",
+      "description": "Naučte se programovat od základů. Kurzy pro začátečníky i pokročilé.",
+      "ctr": 1.8,
+      "conversions": 8
+    },
+    {
+      "headline": "Záložní baterie 20000mAh - Akce",
+      "description": "Výkonná powerbanka s rychlonabíjením. Exkluzivní sleva 40%! Skladem poslední kusy. Kupte nyní!",
+      "ctr": 6.1,
+      "conversions": 92
+    }
+  ]
+}
